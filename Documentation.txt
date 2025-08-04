@@ -1,0 +1,40 @@
+ "Machine Learning Project Documentation"
+
+Project Title: Diabetes Prediction using Multiple ML Models with Streamlit Interface
+Submitted by: Sameer
+Objective: To build a machine learning system that predicts whether a person has diabetes based on health parameters. 
+The system compares multiple models and selects the best-performing one using Streamlit.
+
+"Step 1: Dataset Selection
+Dataset Name: Pima Indians Diabetes Database
+Source: Kaggle attached in this zip or download via link below
+src: https://www.kaggle.com/datasets/mathchi/diabetes-data-set
+Target column: Outcome (0 = No diabetes, 1 = Has diabetes)"
+
+"Step 2: Environment Setup
+Required Libraries:
+Install required packages using the command below:
+pip install streamlit pandas numpy matplotlib seaborn scikit-learn"
+
+
+"step 3 Run the Streamlit App
+Terminal command:
+
+streamlit run app.py
+
+What it does:
+Uploads the dataset
+Preprocesses data (handling missing values, scaling)
+Performs feature selection
+Trains 4 models:
+Logistic Regression
+Random Forest
+Support Vector Machine (SVM)
+K-Nearest Neighbors (KNN)
+Compares accuracies and shows a bar graph
+Outputs the best model based on accuracy
+
+ Project By
+  Sameer
+Internship DataScience
+Streamlit-Based Model Comparison Tool
